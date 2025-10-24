@@ -1,0 +1,10 @@
+
+
+int main(){
+	int x = 0;
+	int y = 1;
+	if (x) {
+		y = 0;
+	}
+	return x;
+}
